@@ -100,7 +100,7 @@ export function CategorizeReviewDialog({
 
   return (
     <Dialog open onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="max-h-[85vh] max-w-2xl gap-0 overflow-hidden p-0">
+      <DialogContent className="max-h-[85vh] grid-cols-1 grid-rows-[auto_minmax(0,1fr)_auto] gap-0 overflow-hidden p-0 sm:max-w-[min(42rem,calc(100%-2rem))]">
         <DialogHeader className="px-6 pb-3 pt-6">
           <DialogTitle className="font-serif text-2xl tracking-tight">
             AI categorization
@@ -207,7 +207,7 @@ export function CategorizeReviewDialog({
           </div>
         </ScrollArea>
 
-        <DialogFooter className="border-t bg-muted/30 px-6 py-4">
+        <DialogFooter className="mx-0 mb-0 border-t bg-muted/30 px-6 py-4">
           <div className="me-auto flex flex-col gap-0.5 text-xs text-muted-foreground">
             <div>
               <span className="font-medium text-foreground">
